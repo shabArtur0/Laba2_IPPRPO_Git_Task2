@@ -1,3 +1,4 @@
 public class CurrencyConverter {
-    // Код будет добавлен в следующих коммитах
+    private static final double USD_RATE = 0.335;
+    private static final double EUR_RATE = 0.288;
 }

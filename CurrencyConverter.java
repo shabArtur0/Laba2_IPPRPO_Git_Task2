@@ -1,5 +1,4 @@
-public class CurrencyConverter 
-{
+public class CurrencyConverter {
 
     private static final double USD_RATE = 0.335;
     private static final double EUR_RATE = 0.288;
@@ -11,4 +10,5 @@ public class CurrencyConverter
     public static double convertRubToEur(double rubles) {
         return rubles * EUR_RATE;
     }
+
 }
